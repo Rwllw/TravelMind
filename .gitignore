@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+*.db*
+.venv*/
+.solver/
+.deps/
+__pycache__/
+*.log
+*.zip
